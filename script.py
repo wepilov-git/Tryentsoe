@@ -13,9 +13,9 @@ client = EntsoePandasClient(api_key=API_TOKEN)
 
 COUNTRIES = ['DE', 'FR', 'NL', 'BE', 'CH', 'AT', 'PL', 'IT', 'ES', 'PT']
 
-DB_DIR = r"/storage/emulated/0/Download"
+DB_DIR = r"/storage/emulated/0/1"
 os.makedirs(DB_DIR, exist_ok=True)
-DB_PATH = os.path.join(DB_DIR, "entsoe_data.db")
+DB_PATH = os.path.join(DB_DIR, "entsoe_data1.db")
 LOG_PATH = os.path.join(DB_DIR, "entsoe_log.txt")
 
 def log_message(message):

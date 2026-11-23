@@ -9,7 +9,7 @@ from plotly.subplots import make_subplots
 
 # ==========================================
 # 1. НАСТРОЙКИ И ОБЪЯВЛЕНИЕ ЛОГЕРА
-# ==========================================
+# =========================================71dbea=
 API_TOKEN = '71dbea05-02be-4d8d-9adf-95d5b7df8a17'
 client = EntsoePandasClient(api_key=API_TOKEN)
 COUNTRIES = ['DE', 'FR', 'NL', 'BE', 'CH', 'AT', 'PL', 'IT', 'ES', 'PT']

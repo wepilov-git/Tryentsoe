@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЄС Енергомоніторинг</title>
+    <script src="https://jsdelivr.net"></script>
+    <style>
+        body{font-family:Arial,sans-serif;margin:20px;background:#f4f6f9;color:#333;}
+        h2{text-align:center;color:#2c3e50;margin-top:30px;}
+        .container{max-width:800px;margin:0 auto;background:white;padding:20px;box-shadow:0 4px 6px rgba(0,0,0,0.1);border-radius:8px;}
+        table{width:100%;border-collapse:collapse;margin-top:20px;}
+        th,td{padding:12px;text-align:center;border-bottom:1px solid #ddd;}
+        th{background:#34495e;color:white;}
+        .act{color:#2ecc71;font-weight:bold;}
+        .forc{color:#3498db;font-weight:bold;}
+        .info{text-align:center;color:#7f8c8d;margin-bottom:20px;}
+        .chart-box{max-width:450px;margin: 20px auto;}
+    </style></head>
+    <body>
+        <div class="container">
+            <h2>📊 Розподіл поточного навантаження ЕС</h2>
+            <div class="info">Часовий зріз діаграми: 2026-11-07 12:00 CET (Сума: 6,420 МВт)</div>
+            <div class="chart-box"><canvas id="pieChart"></canvas></div>
+            
+            <h2>📊 Загальне споживання ЕС (Останні 12 інтервалів)</h2>
+            <table><tr><th>Час (CET)</th><th>Сума Факту ЕС (МВт)</th><th>Сума Прогнозу ЕС (МВт)</th></tr><tr><td>2026-11-07 12:00</td><td class='act'>6,420</td><td class='forc'>0</td></tr><tr><td>2026-11-07 11:45</td><td class='act'>24,419</td><td class='forc'>0</td></tr><tr><td>2026-11-07 11:30</td><td class='act'>24,483</td><td class='forc'>0</td></tr><tr><td>2026-11-07 11:15</td><td class='act'>24,509</td><td class='forc'>0</td></tr><tr><td>2026-11-07 11:00</td><td class='act'>68,659</td><td class='forc'>0</td></tr><tr><td>2026-11-07 10:45</td><td class='act'>166,466</td><td class='forc'>0</td></tr><tr><td>2026-11-07 10:30</td><td class='act'>273,513</td><td class='forc'>0</td></tr><tr><td>2026-11-07 10:15</td><td class='act'>281,985</td><td class='forc'>0</td></tr><tr><td>2026-11-07 10:00</td><td class='act'>320,429</td><td class='forc'>0</td></tr><tr><td>2026-11-07 09:45</td><td class='act'>300,107</td><td class='forc'>0</td></tr><tr><td>2026-11-07 09:30</td><td class='act'>303,605</td><td class='forc'>0</td></tr><tr><td>2026-11-07 09:15</td><td class='act'>297,610</td><td class='forc'>0</td></tr></table>
+        </div>
+        <script>
+            const ctx = document.getElementById('pieChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'pie',
+                data: {
+                    labels: ['LT', 'RO'],
+                    datasets: [{
+                        data: [1583.85849, 4837.0],
+                        backgroundColor: ['#2ecc71', '#3498db', '#9b59b6', '#e67e22', '#e74c3c', '#1abc9c', '#f1c40f', '#34495e', '#a0a0a0']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { position: 'right' } }
+                }
+            });
+        </script>
+    </body></html>

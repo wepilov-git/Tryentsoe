@@ -1,0 +1,465 @@
+﻿City_Code,City,Country,WMO_ID,Station_Name
+BE001C,Bruxelles/Brussel,Belgium,06451,Brussels National Airport (Zaventem)
+BE002C,Antwerpen,Belgium,06450,Antwerpen / Deurne
+BE004C,Charleroi,Belgium,06449,Charleroi / Gosselies
+BE005C,Liège,Belgium,06478,Bierset (Liège Airport)
+BE011C,Oostende,Belgium,06407,Oostende (Airport)
+BG001C,Sofia,Bulgaria,15614,Sofia (Observatory)
+BG002C,Plovdiv,Bulgaria,15625,Plovdiv
+BG003C,Varna,Bulgaria,15552,Varna
+BG004C,Burgas,Bulgaria,15655,Burgas
+BG005C,Pleven,Bulgaria,15526,Pleven
+BG006C,Ruse,Bulgaria,15535,Ruse
+BG007C,Vidin,Bulgaria,15502,Vidin
+BG008C,Stara Zagora,Bulgaria,15627,Stara Zagora
+BG009C,Sliven,Bulgaria,15640,Sliven
+BG010C,Dobrich,Bulgaria,15550,Dobrich
+BG011C,Shumen,Bulgaria,15544,Shumen
+BG014C,Haskovo,Bulgaria,15635,Haskovo
+BG015C,Pazardzhik,Bulgaria,15615,Pazardzhik
+BG016C,Blagoevgrad,Bulgaria,15712,Sandanski / Blagoevgrad
+BG017C,Veliko Tarnovo,Bulgaria,15530,Veliko Tarnovo
+BG018C,Vratsa,Bulgaria,15514,Vratsa
+CZ001C,Praha,Czechia,11518,Praha / Ruzyně
+CZ002C,Brno,Czechia,11723,Brno / Tuřany
+CZ003C,Ostrava,Czechia,11782,Ostrava / Mošnov
+CZ004C,Plzeň,Czechia,11450,Plzeň / Líně
+CZ005C,Ústí nad Labem,Czechia,11502,Ústí nad Labem
+CZ006C,Olomouc,Czechia,11742,Přerov / Olomouc
+CZ007C,Liberec,Czechia,11603,Liberec
+CZ008C,České Budějovice,Czechia,11546,České Budějovice
+CZ009C,Hradec Králové,Czechia,11648,Hradec Králové
+CZ010C,Pardubice,Czechia,11652,Pardubice
+CZ011C,Zlín,Czechia,11774,Holešov / Zlín
+CZ013C,Karlovy Vary,Czechia,11414,Karlovy Vary
+DK001C,København,Denmark,06180,København / Kastrup
+DK002C,Århus,Denmark,06070,Tirstrup (Aarhus Airport)
+DK003C,Odense,Denmark,06120,Odense Lufthavn
+DK004C,Aalborg,Denmark,06030,Aalborg
+DE001C,Berlin,Germany,10384,Berlin-Tempelhof
+DE002C,Hamburg,Germany,10147,Hamburg-Fuhlsbüttel
+DE003C,München,Germany,10865,München-Stadt
+DE004C,Köln,Germany,10513,Köln/Bonn Flughafen
+DE005C,Frankfurt am Main,Germany,10637,Frankfurt/Main Flughafen
+DE006C,Essen,Germany,10410,Essen-Bredeney
+DE007C,Stuttgart,Germany,10738,Stuttgart-Echterdingen
+DE008C,Leipzig,Germany,10469,Leipzig/Halle
+DE009C,Dresden,Germany,10488,Dresden-Klotzsche
+DE011C,Düsseldorf,Germany,10400,Düsseldorf Flughafen
+DE012C,Bremen,Germany,10224,Bremen
+DE013C,Hannover,Germany,10338,Hannover
+DE014C,Nürnberg,Germany,10763,Nürnberg
+DE017C,Halle an der Saale,Germany,10466,Halle-Kröllwitz
+DE018C,Magdeburg,Germany,10361,Magdeburg
+DE020C,Göttingen,Germany,10444,Göttingen
+DE024C,Trier,Germany,10609,Trier-Petrisberg
+DE025C,Freiburg im Breisgau,Germany,10803,Freiburg
+DE026C,Regensburg,Germany,10776,Regensburg
+DE028C,Weimar,Germany,10555,Weimar
+DE029C,Schwerin,Germany,10162,Schwerin
+DE030C,Erfurt,Germany,10554,Erfurt-Weimar
+DE031C,Augsburg,Germany,10852,Augsburg
+DE032C,Bonn,Germany,10513,Köln/Bonn Flughafen
+DE033C,Karlsruhe,Germany,10727,Karlsruhe
+DE035C,Mainz,Germany,10635,Mainz-Lerchenberg
+DE036C,Kiel,Germany,10046,Kiel-Holtenau
+DE037C,Saarbrücken,Germany,10708,Saarbrücken/Ensheim
+DE038C,Potsdam,Germany,10379,Potsdam
+DE040C,Rostock,Germany,10170,Rostock-Warnemünde
+DE048C,Villingen-Schwenningen,Germany,10815,Villingen-Schwenningen
+DE049C,Flensburg,Germany,10033,Flensburg
+DE051C,Konstanz,Germany,10929,Konstanz
+DE054C,Gießen,Germany,10532,Gießen
+DE056C,Bayreuth,Germany,10675,Bayreuth
+DE059C,Bamberg,Germany,10671,Bamberg
+DE060C,Plauen,Germany,10569,Plauen
+DE063C,Kempten (Allgäu),Germany,10946,Kempten
+DE066C,Rosenheim,Germany,10980,Rosenheim
+DE068C,Stralsund,Germany,10093,Stralsund
+DE069C,Friedrichshafen,Germany,10935,Friedrichshafen
+DE071C,Görlitz,Germany,10499,Görlitz
+DE075C,Greifswald,Germany,10184,Greifswald
+DE078C,Passau,Germany,10895,Passau
+DE081C,Mannheim,Germany,10729,Mannheim
+DE083C,Münster,Germany,10315,Münster/Osnabrück
+DE084C,Chemnitz,Germany,10577,Chemnitz
+DE085C,Braunschweig,Germany,10348,Braunschweig
+DE086C,Aachen,Germany,10501,Aachen
+DE089C,Lübeck,Germany,10156,Lübeck-Blankensee
+DE091C,Kassel,Germany,10438,Kassel
+DE095C,Osnabrück,Germany,10315,Münster/Osnabrück
+DE102C,Würzburg,Germany,10655,Würzburg
+DE105C,Bremerhaven,Germany,10129,Bremerhaven
+DE110C,Ulm,Germany,10838,Ulm
+DE112C,Ingolstadt,Germany,10860,Ingolstadt
+DE113C,Gera,Germany,10567,Gera-Leumnitz
+DE117C,Cottbus,Germany,10496,Cottbus
+EE001C,Tallinn,Estonia,26038,Tallinn-Harku
+EE002C,Tartu,Estonia,26242,Tartu-Tõravere
+EE003C,Narva,Estonia,26058,Narva
+IE001C,Dublin,Ireland,03969,Dublin Airport
+IE002C,Cork,Ireland,03955,Cork Airport
+IE003C,Limerick,Ireland,03962,Shannon Airport
+IE004C,Galway,Ireland,03965,Galway / Mace Head
+IE005C,Waterford,Ireland,03956,Johnstown Castle (Waterford)
+EL001C,Athina,Greece,16716,Athens (Hellinikon)
+EL002C,Thessaloniki,Greece,16622,Thessaloniki (Airport)
+EL003C,Pátra,Greece,16689,Patrai / Araxos
+EL004C,Irakleio,Greece,16754,Heraklion (Airport)
+EL005C,Larisa,Greece,16648,Larissa (Airport)
+EL006C,Volos,Greece,16665,Anchialos / Volos
+EL007C,Ioannina,Greece,16642,Ioannina (Airport)
+EL008C,Kavala,Greece,16624,Chrysoupoli / Kavala
+EL009C,Kalamata,Greece,16726,Kalamata (Airport)
+ES001C,Madrid,Spain,08221,Madrid / Barajas
+ES002C,Barcelona,Spain,08181,Barcelona / Aeropuerto
+ES003C,Valencia,Spain,08284,Valencia / Aeropuerto
+ES004C,Sevilla,Spain,08391,Sevilla / San Pablo
+ES005C,Zaragoza,Spain,08160,Zaragoza / Aeropuerto
+ES006C,Málaga,Spain,08482,Málaga / Aeropuerto
+ES007C,Murcia,Spain,08430,Murcia
+ES008C,Las Palmas de Gran Canaria,Spain,60030,Las Palmas / Gran Canaria
+ES009C,Valladolid,Spain,08141,Valladolid
+ES010C,Palma de Mallorca,Spain,08306,Palma de Mallorca / Son Sant Joan
+ES011C,Santiago de Compostela,Spain,08042,Santiago / Labacolla
+ES012C,Vitoria-Gasteiz,Spain,08080,Vitoria
+ES013C,Oviedo,Spain,08015,Oviedo
+ES014C,Pamplona/Iruña,Spain,08085,Pamplona / Noain
+ES015C,Santander,Spain,08023,Santander
+ES016C,Toledo,Spain,08272,Toledo
+ES017C,Badajoz,Spain,08330,Badajoz / Talavera La Real
+ES018C,Logroño,Spain,08084,Logroño / Agoncillo
+ES019C,Bilbao,Spain,08025,Bilbao / Sondica
+ES020C,Córdoba,Spain,08410,Córdoba / Aeropuerto
+ES021C,Alicante/Alacant,Spain,08360,Alicante / El Altet
+ES022C,Vigo,Spain,08045,Vigo / Peinador
+ES023C,Gijón,Spain,08014,Gijón / Musel
+ES024C,Santa Cruz de Tenerife,Spain,60020,Santa Cruz de Tenerife
+ES025C,A Coruña,Spain,08001,A Coruña
+ES026C,Reus,Spain,08175,Reus / Aeropuerto
+ES028C,Lugo,Spain,08008,Lugo / Rozas
+ES029C,San Fernando,Spain,08453,San Fernando
+ES030C,Girona,Spain,08184,Girona / Costa Brava
+ES031C,Cáceres,Spain,08261,Cáceres
+ES036C,Palencia,Spain,08140,Palencia
+ES038C,Pontevedra,Spain,08044,Pontevedra
+ES039C,Ceuta,Spain,60320,Ceuta
+ES041C,Guadalajara,Spain,08226,Guadalajara
+ES043C,Ciudad Real,Spain,08348,Ciudad Real
+ES045C,Melilla,Spain,60338,Melilla
+ES046C,Ponferrada,Spain,08053,Ponferrada
+ES047C,Zamora,Spain,08130,Zamora
+ES055C,Arrecife,Spain,60040,Lanzarote / Aeropuerto
+ES059C,Granada,Spain,08419,Granada / Aeropuerto
+ES062C,Jerez de la Frontera,Spain,08451,Jerez de la Frontera / Aeropuerto
+ES063C,San Sebastián/Donostia,Spain,08027,San Sebastián / Igueldo
+ES065C,Almería,Spain,08487,Almería / Aeropuerto
+ES066C,Burgos,Spain,08075,Burgos / Villafría
+ES067C,Salamanca,Spain,08202,Salamanca / Matacán
+ES068C,Albacete,Spain,08280,Albacete / Los Llanos
+ES069C,Castellón de la Plana,Spain,08286,Castellón / Almazora
+ES070C,Huelva,Spain,08383,Huelva
+ES071C,Cádiz,Spain,08452,Cádiz
+ES072C,León,Spain,08055,León / Virgen del Camino
+ES073C,Tarragona,Spain,08176,Tarragona
+ES074C,Jaén,Spain,08417,Jaén
+ES075C,Lleida,Spain,08171,Lleida
+ES076C,Ourense,Spain,08048,Ourense
+ES084C,Ávila,Spain,08210,Ávila
+ES088C,Cuenca,Spain,08231,Cuenca
+ES089C,Eivissa,Spain,08373,Ibiza / Es Codola
+ES116C,Sabadell,Spain,08192,Sabadell / Aeropuerto
+ES118C,Huesca,Spain,08094,Huesca / Monflorite
+FR001C,Paris,France,07156,Paris-Montsouris
+FR002C,Lyon,France,07481,Lyon-Saint Exupéry
+FR003C,Lille,France,07015,Lille-Lesquin
+FR004C,Marseille,France,07650,Marseille / Marignane
+FR005C,Bordeaux,France,07510,Bordeaux-Mérignac
+FR006C,Toulouse,France,07630,Toulouse-Blagnac
+FR007C,Nantes,France,07222,Nantes-Bouguenais
+FR008C,Nice,France,07690,Nice-Côte d'Azur
+FR009C,Strasbourg,France,07190,Strasbourg-Entzheim
+FR010C,Rouen,France,07037,Rouen-Boos
+FR011C,Montpellier,France,07643,Montpellier-Fréjorgues
+FR012C,Grenoble,France,07486,Grenoble-Saint-Geoirs
+FR013C,Tours,France,07240,Tours-ParcAy-Meslay
+FR014C,Cannes-Antibes,France,07684,Cannes-Mandelieu
+FR015C,Toulon,France,07660,Toulon / Hyères
+FR016C,Rennes,France,07130,Rennes-Saint-Jacques
+FR017C,Reims,France,07072,Reims-Prunay
+FR018C,Orléans,France,07249,Orléans-Bricy
+FR019C,Nancy,France,07180,Nancy-Essey
+FR020C,Dijon,France,07280,Dijon-Longvic
+FR021C,Clermont-Ferrand,France,07460,Clermont-Ferrand / Aulnat
+FR022C,Le Havre,France,07028,Le Havre-Octeville
+FR023C,Saint-Étienne,France,07475,Saint-Étienne-Bouthéon
+FR024C,Angers,France,07230,Angers-Beaucouzé
+FR025C,Mulhouse,France,07299,Bâle-Mulhouse
+FR027C,Metz,France,07090,Metz-Nancy-Lorraine
+FR028C,Nîmes,France,07645,Nîmes-Courbessac
+FR029C,Le Mans,France,07235,Le Mans
+FR031C,Caen,France,07027,Caen-Carpiquet
+FR032C,Limoges,France,07434,Limoges-Bellegarde
+FR033C,Aix-en-Provence,France,07652,Aix-en-Provence
+FR034C,Brest,France,07110,Brest-Guipavas
+FR035C,Amiens,France,07017,Amiens-Glisy
+FR036C,Dunkerque,France,07010,Dunkerque
+FR037C,Perpignan,France,07747,Perpignan-Rivesaltes
+HR001C,Zagreb,Croatia,14240,Zagreb / Maksimir
+HR002C,Rijeka,Croatia,14317,Rijeka / Kozala
+HR003C,Slavonski Brod,Croatia,14370,Slavonski Brod
+HR004C,Osijek,Croatia,14280,Osijek / Klisa
+HR005C,Split,Croatia,14445,Split / Marjan
+HR006C,Pula/Pola,Croatia,14307,Pula Airport
+HR007C,Zadar,Croatia,14428,Zadar / Zemunik
+IT001C,Roma,Italy,16242,Roma / Fiumicino
+IT002C,Milano,Italy,16080,Milano / Linate
+IT003C,Napoli,Italy,16289,Napoli / Capodichino
+IT004C,Torino,Italy,16059,Torino / Caselle
+IT005C,Palermo,Italy,16405,Palermo / Punta Raisi
+IT006C,Genova,Italy,16120,Genova / Sestri
+IT007C,Firenze,Italy,16170,Firenze / Peretola
+IT008C,Bari,Italy,16270,Bari / Palese Macchie
+IT009C,Bologna,Italy,16140,Bologna / Borgo Panigale
+IT010C,Catania,Italy,16460,Catania / Fontanarossa
+IT011C,Venezia,Italy,16105,Venezia / Tessera
+IT012C,Verona,Italy,16090,Verona / Villafranca
+IT013C,Cremona,Italy,16076,Piacenza / San Damiano
+IT014C,Trento,Italy,16022,Paganella / Trento
+IT015C,Trieste,Italy,16110,Trieste
+IT016C,Perugia,Italy,16181,Perugia / Sant'Egidio
+IT017C,Ancona,Italy,16191,Ancona / Falconara
+IT018C,Pescara,Italy,16230,Pescara
+IT019C,Campobasso,Italy,16252,Campobasso
+IT020C,Caserta,Italy,16280,Grazzanise
+IT021C,Taranto,Italy,16325,Marina di Ginosa
+IT022C,Potenza,Italy,16300,Potenza
+IT023C,Catanzaro,Italy,16350,Crotone / Catanzaro
+IT024C,Reggio di Calabria,Italy,16422,Reggio Calabria
+IT025C,Sassari,Italy,16520,Alghero / Sassari
+IT026C,Cagliari,Italy,16560,Cagliari / Elmas
+IT028C,Brescia,Italy,16088,Brescia / Ghedi
+IT030C,Foggia,Italy,16261,Foggia / Amendola
+IT032C,Piacenza,Italy,16076,Piacenza
+IT033C,Bolzano,Italy,16020,Bolzano
+IT034C,Udine,Italy,16044,Udine / Campoformido
+IT035C,La Spezia,Italy,16124,Sarzana / La Spezia
+IT036C,Lecce,Italy,16332,Lecce / Galatina
+IT040C,Pisa,Italy,16158,Pisa / San Giusto
+IT041C,Treviso,Italy,16099,Treviso / Sant'Angelo
+IT059C,Messina,Italy,16420,Messina
+IT061C,Parma,Italy,16130,Parma
+IT064C,Ravenna,Italy,16146,Cervia / Ravenna
+IT065C,Ferrara,Italy,16138,Ferrara
+IT066C,Rimini,Italy,16149,Rimini / Miramare
+IT067C,Siracusa,Italy,16464,Cozzo Spadaro
+IT068C,Bergamo,Italy,16072,Bergamo / Orio al Serio
+IT069C,Forlì,Italy,16147,Forlì
+IT070C,Latina,Italy,16243,Latina
+IT073C,Novara,Italy,16064,Novara / Cameri
+IT075C,Arezzo,Italy,16172,Arezzo
+IT076C,Grosseto,Italy,16206,Grosseto
+IT077C,Brindisi,Italy,16320,Brindisi / Casale
+IT078C,Trapani,Italy,16429,Trapani / Birgi
+IT082C,L'Aquila,Italy,16219,Monte Terminillo
+CY001C,Lefkosia,Cyprus,17607,Athalassa / Nicosia
+LV001C,Rīga,Latvia,26422,Riga
+LV002C,Liepāja,Latvia,26406,Liepaja
+LV003C,Jelgava,Latvia,26424,Dobele / Jelgava
+LV004C,Daugavpils,Latvia,26544,Daugavpils
+LT001C,Vilnius,Lithuania,26730,Vilnius
+LT002C,Kaunas,Lithuania,26629,Kaunas
+LT003C,Panevėžys,Lithuania,26531,Birzai / Panevezys
+LT005C,Klaipėda,Lithuania,26509,Klaipeda
+LT006C,Šiauliai,Lithuania,26524,Siauliai
+LU001C,Luxembourg,Luxembourg,06590,Luxembourg / Findel
+HU001C,Budapest,Hungary,12843,Budapest / Pestszentlőrinc
+HU002C,Miskolc,Hungary,12772,Miskolc
+HU003C,Nyíregyháza,Hungary,12892,Nyíregyháza / Napkor
+HU004C,Pécs,Hungary,12942,Pécs / Pogány
+HU005C,Debrecen,Hungary,12882,Debrecen
+HU006C,Szeged,Hungary,12982,Szeged
+HU007C,Győr,Hungary,12822,Győr
+HU008C,Kecskemét,Hungary,12970,Kecskemét
+HU010C,Szombathely,Hungary,12812,Szombathely
+HU011C,Szolnok,Hungary,12860,Szolnok
+HU014C,Békéscsaba,Hungary,12992,Békéscsaba
+HU015C,Kaposvár,Hungary,12935,Siófok / Kaposvár
+HU018C,Zalaegerszeg,Hungary,12915,Zalaegerszeg
+MT001C,Greater Valletta,Malta,16597,Luqa / Malta
+NL001C,Amsterdam,Netherlands,06240,Amsterdam / Schiphol
+NL005C,Almere,Netherlands,06269,Lelystad
+NL008C,Arnhem,Netherlands,06275,Deelen / Arnhem
+NL009C,Assen,Netherlands,06280,Eelde / Groningen
+NL010C,Bergen op Zoom,Netherlands,06340,Woensdrecht
+NL011C,Breda,Netherlands,06350,Gilze-Rijen
+NL014C,Eindhoven,Netherlands,06370,Eindhoven
+NL015C,Enschede,Netherlands,06290,Twenthe / Enschede
+NL017C,'s-Gravenhage,Netherlands,06210,Valkenburg
+NL018C,Groningen,Netherlands,06280,Eelde / Groningen
+NL022C,Heerlen,Netherlands,06380,Maastricht / Beek
+NL028C,Leeuwarden,Netherlands,06270,Leeuwarden
+NL030C,Lelystad,Netherlands,06269,Lelystad
+NL031C,Maastricht,Netherlands,06380,Maastricht
+NL032C,Middelburg,Netherlands,06310,Vlissingen
+NL037C,Rotterdam,Netherlands,06344,Rotterdam
+NL042C,Utrecht,Netherlands,06260,De Bilt / Utrecht
+NL044C,Venlo,Netherlands,06391,Arcen / Venlo
+NL047C,Zwolle,Netherlands,06278,Heino / Zwolle
+AT001C,Wien,Austria,11035,Wien / Hohe Warte
+AT002C,Graz,Austria,11240,Graz / Thalerhof
+AT003C,Linz,Austria,11010,Linz / Hörsching
+AT004C,Salzburg,Austria,11150,Salzburg / Flughafen
+AT005C,Innsbruck,Austria,11120,Innsbruck / Flughafen
+AT006C,Klagenfurt,Austria,11231,Klagenfurt / Flughafen
+PL001C,Warszawa,Poland,12375,Warszawa / Okęcie
+PL002C,Łódź,Poland,12465,Łódź / Lublinek
+PL003C,Kraków,Poland,12566,Kraków / Balice
+PL004C,Wrocław,Poland,12424,Wrocław / Strachowice
+PL005C,Poznań,Poland,12330,Poznań / Ławica
+PL006C,Gdańsk,Poland,12150,Gdańsk / Rębiechowo
+PL007C,Szczecin,Poland,12205,Szczecin / Dąbie
+PL008C,Bydgoszcz,Poland,12235,Chojnice / Bydgoszcz
+PL009C,Lublin,Poland,12495,Lublin / Radawiec
+PL010C,Katowice,Poland,12560,Katowice / Muchowiec
+PL011C,Białystok,Poland,12295,Białystok
+PL012C,Kielce,Poland,12570,Kielce / Suków
+PL013C,Toruń,Poland,12250,Toruń
+PL014C,Olsztyn,Poland,12272,Olsztyn
+PL015C,Rzeszów,Poland,12580,Rzeszów / Jasionka
+PL016C,Opole,Poland,12530,Opole
+PL017C,Gorzów Wielkopolski,Poland,12300,Gorzów Wielkopolski
+PL018C,Zielona Góra,Poland,12400,Zielona Góra
+PL019C,Jelenia Góra,Poland,12500,Jelenia Góra
+PL020C,Nowy Sącz,Poland,12660,Nowy Sącz
+PL021C,Suwałki,Poland,12195,Suwałki
+PL022C,Konin,Poland,12345,Koło / Konin
+PL024C,Częstochowa,Poland,12550,Częstochowa
+PL026C,Płock,Poland,12360,Płock
+PL027C,Kalisz,Poland,12435,Kalisz
+PL028C,Koszalin,Poland,12105,Koszalin
+PL029C,Słupsk,Poland,12120,Łeba / Słupsk
+PL031C,Siedlce,Poland,12385,Siedlce
+PL034C,Piła,Poland,12230,Piła
+PL040C,Przemyśl,Poland,12695,Przemyśl
+PL041C,Zamość,Poland,12595,Zamość
+PL048C,Leszno,Poland,12418,Leszno
+PL058C,Bielsko-Biała,Poland,12600,Bielsko-Biała
+PL062C,Elbląg,Poland,12160,Elbląg
+PL064C,Tarnów,Poland,12575,Tarnów
+PL066C,Legnica,Poland,12415,Legnica
+PT001C,Lisboa,Portugal,08535,Lisboa / Geofísica
+PT002C,Porto,Portugal,08545,Porto / Pedras Rubras
+PT003C,Braga,Portugal,08544,Braga / Merelim
+PT004C,Funchal,Portugal,08522,Funchal / Madeira
+PT005C,Coimbra,Portugal,08549,Coimbra / Bencanta
+PT006C,Setúbal,Portugal,08536,Lisboa / Portela
+PT007C,Ponta Delgada,Portugal,08512,Ponta Delgada / Açores
+PT008C,Aveiro,Portugal,08546,Aveiro
+PT009C,Faro,Portugal,08554,Faro / Aeroporto
+PT010C,Viseu,Portugal,08560,Viseu
+PT011C,Viana do Castelo,Portugal,08543,Viana do Castelo
+RO001C,București,Romania,15420,București / Băneasa
+RO002C,Cluj-Napoca,Romania,15120,Cluj-Napoca
+RO003C,Timișoara,Romania,15247,Timișoara
+RO004C,Craiova,Romania,15450,Craiova
+RO005C,Brăila,Romania,15310,Galați / Brăila
+RO006C,Oradea,Romania,15080,Oradea
+RO007C,Bacău,Romania,15150,Bacău
+RO008C,Arad,Romania,15200,Arad
+RO009C,Sibiu,Romania,15260,Sibiu
+RO010C,Târgu Mureș,Romania,15145,Târgu Mureș
+RO012C,Călărași,Romania,15460,Călărași
+RO013C,Giurgiu,Romania,15470,Giurgiu
+RO016C,Târgu Jiu,Romania,15340,Târgu Jiu
+RO017C,Tulcea,Romania,15335,Tulcea
+RO022C,Bistrița,Romania,15085,Bistrița
+RO023C,Constanța,Romania,15480,Constanța
+RO024C,Iași,Romania,15090,Iași
+RO025C,Galați,Romania,15310,Galați
+RO026C,Brașov,Romania,15302,Brașov / Ghimbav
+RO029C,Baia Mare,Romania,15040,Baia Mare
+RO030C,Buzău,Romania,15350,Buzău
+RO031C,Satu Mare,Romania,15010,Satu Mare
+RO032C,Botoșani,Romania,15020,Botoșani
+RO033C,Râmnicu Vâlcea,Romania,15346,Râmnicu Vâlcea
+RO034C,Suceava,Romania,15015,Suceava
+RO035C,Drobeta-Turnu Severin,Romania,15410,Drobeta-Turnu Severin
+SI001C,Ljubljana,Slovenia,14015,Ljubljana / Bežigrad
+SI002C,Maribor,Slovenia,14026,Maribor / Slivnica
+SK001C,Bratislava,Slovakia,11816,Bratislava / Ivanka
+SK002C,Košice,Slovakia,11968,Košice / Barca
+SK003C,Banská Bystrica,Slovakia,11903,Sliač / Banská Bystrica
+SK004C,Nitra,Slovakia,11855,Nitra
+SK005C,Prešov,Slovakia,11958,Prešov
+SK006C,Žilina,Slovakia,11841,Žilina / Dolný Hričov
+SK007C,Trnava,Slovakia,11826,Piešťany / Trnava
+SK008C,Trenčín,Slovakia,11824,Trenčín
+FI001C,Helsinki/Helsingfors,Finland,02974,Helsinki-Vantaa
+FI002C,Tampere/Tammerfors,Finland,02944,Tampere-Pirkkala
+FI003C,Turku/Åbo,Finland,02972,Turku Airport
+FI004C,Oulu/Uleåborg,Finland,02875,Oulu Airport
+FI008C,Kuopio,Finland,02917,Kuopio Airport
+FI009C,Jyväskylä,Finland,02935,Jyväskylä Airport
+SE001C,Stockholm,Sweden,02460,Stockholm / Arlanda
+SE002C,Göteborg,Sweden,02512,Göteborg / Landvetter
+SE003C,Malmö,Sweden,02636,Malmö / Sturup
+SE004C,Jönköping,Sweden,02550,Jönköping Airport
+SE005C,Umeå,Sweden,02286,Umeå Airport
+SE006C,Uppsala,Sweden,02458,Uppsala
+SE007C,Linköping,Sweden,02562,Linköping / Malmen
+SE008C,Örebro,Sweden,02432,Örebro Airport
+SE010C,Västerås,Sweden,02446,Västerås / Hässlö
+SE011C,Norrköping,Sweden,02570,Norrköping / Kungsängen
+SE012C,Helsingborg,Sweden,02611,Helsingborg
+SE015C,Växjö,Sweden,02641,Växjö / Kronoberg
+NO001C,Oslo,Norway,01492,Oslo / Blindern
+NO002C,Bergen,Norway,01317,Bergen / Florida
+NO003C,Trondheim,Norway,01271,Trondheim / Værnes
+NO004C,Stavanger,Norway,01415,Stavanger / Sola
+CH001C,Bern,Switzerland,06631,Bern / Zollikofen
+CH002C,Zurich,Switzerland,06660,Zürich / Fluntern
+CH003C,Geneva,Switzerland,06700,Genève / Cointrin
+CH004C,Basel,Switzerland,06601,Basel / Binningen
+CH005C,Lausanne,Switzerland,06711,Pully / Lausanne
+CH006C,Lucerne,Switzerland,06650,Luzern
+CH008C,Lugano,Switzerland,06770,Lugano
+CH009C,St. Gallen,Switzerland,06681,St. Gallen
+UK001C,London,United Kingdom,03772,London Heathrow
+UK002C,Birmingham,United Kingdom,03534,Birmingham Airport
+UK003C,Leeds,United Kingdom,03347,Leeds Bradford
+UK004C,Glasgow,United Kingdom,03140,Glasgow Airport
+UK006C,Liverpool,United Kingdom,03321,Liverpool / Crosby
+UK007C,Edinburgh,United Kingdom,03160,Edinburgh Airport
+UK008C,Manchester,United Kingdom,03334,Manchester Airport
+UK009C,Cardiff,United Kingdom,03715,Cardiff Airport
+UK010C,Sheffield,United Kingdom,03354,Waddington / Sheffield
+UK011C,Bristol,United Kingdom,03724,Bristol Airport
+UK012C,Belfast,United Kingdom,03917,Belfast Aldergrove
+UK013C,Newcastle upon Tyne,United Kingdom,03240,Boulmer / Newcastle
+UK014C,Leicester,United Kingdom,03462,Wittering / Leicester
+UK015C,Aberdeen,United Kingdom,03091,Aberdeen Dyce
+UK016C,Cambridge,United Kingdom,03571,Cambridge
+UK017C,Exeter,United Kingdom,03839,Exeter Airport
+UK018C,Lincoln,United Kingdom,03377,Waddington / Lincoln
+UK022C,Portsmouth,United Kingdom,03865,Southampton / Portsmouth
+UK024C,Coventry,United Kingdom,03544,Church Lawford / Coventry
+UK025C,Kingston-upon-Hull,United Kingdom,03382,Leconfield / Hull
+UK028C,Nottingham,United Kingdom,03354,Nottingham / Watnall
+UK038C,Darlington,United Kingdom,03265,Topcliffe / Teesside
+UK043C,Great Yarmouth,United Kingdom,03496,Hemsby / Great Yarmouth
+UK065C,Brighton and Hove,United Kingdom,03876,Shoreham / Brighton
+UK066C,Plymouth,United Kingdom,03827,Plymouth Mountbatten
+UK067C,Swansea,United Kingdom,03605,Pembrey Sands / Swansea
+UK070C,Southampton,United Kingdom,03865,Southampton
+UK081C,Luton,United Kingdom,03672,Northolt / Luton
+UK082C,York,United Kingdom,03266,Linton-on-Ouse / York
+UK087C,Bournemouth,United Kingdom,03862,Bournemouth Airport
+UK088C,Southend-on-Sea,United Kingdom,03693,Shoeburyness / Southend
+UK097C,Dundee City,United Kingdom,03171,Leuchars / Dundee
+UK100C,Blackpool,United Kingdom,03318,Blackpool Airport
+UK106C,Oxford,United Kingdom,03649,Brize Norton / Oxford
+UK111C,Norwich,United Kingdom,03492,Norwich Airport
+UK117C,Carlisle,United Kingdom,03220,Carlisle
+UK118C,Crawley,United Kingdom,03776,London Gatwick
+UK127C,Derry & Strabane,United Kingdom,03904,Castlederg / Derry
