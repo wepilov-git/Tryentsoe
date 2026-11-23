@@ -3,3 +3,6 @@
 *.db-shm
 *.log
 __pycache__/
+*.sqlite
+*-journal
+*.save
