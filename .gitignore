@@ -1,8 +1,15 @@
+# Великі бази даних SQLite та журнали
 *.db
 *.db-wal
 *.db-shm
-*.log
-__pycache__/
 *.sqlite
-*-journal
-*.save
+*.log
+
+# Секретні ключі та токени
+.entsoe_token
+.env
+
+# Тимчасові файли Python
+__pycache__/
+*.py[cod]
+*.db-journal
