@@ -359,8 +359,8 @@ if not df_city.empty:
         solar_city_weighted=("w_solar", "sum"),
         wind_city_weighted=("w_wind", "sum"),
     )
-    agg_city["hdd_18"] = np.maximum(0.0, 18.0 - agg_city["at_weighted"])
-    agg_city["cdd_21"] = np.maximum(0.0, agg_city["at_weighted"] - 21.0)
+    agg_city["hdd_18"] = np.maximum(0.0, 18.0 - agg_city["at_solar_weighted"])
+    agg_city["cdd_21"] = np.maximum(0.0, agg_city["at_solar_weighted"] - 21.0)
 
     df_hubs = pd.read_sql_query("""
         SELECT time, Hub_ID, wind_100m, solar_rad_wm2, direct_rad_wm2, cloud_cover
@@ -413,7 +413,7 @@ if not df_city.empty:
     agg_city["solar_expected_mw"] = ((ghi_eff / 1000.0) * agg_city["solar_mw"].fillna(0.0)).round(1)
     agg_city["wind_expected_mw"] = (agg_city["wind100_p3"].fillna(0.0) * agg_city["wind_total_mw"].fillna(0.0)).round(1)
 
-    for c in ["temp_weighted", "at_weighted", "at_solar_weighted", "hdd_18", "cdd_21", "wind_city_weighted", "wind100_mean"]:
+    for c in ["temp_weighted", "at_solar_weighted", "hdd_18", "cdd_21", "wind_city_weighted", "wind100_mean"]:
         agg_city[c] = pd.to_numeric(agg_city[c], errors="coerce").round(2)
     agg_city["wind100_p3"] = pd.to_numeric(agg_city["wind100_p3"], errors="coerce").round(4)
     for c in ["solar_city_weighted", "solar_hub_ghi", "solar_hub_dni", "cloud_hub_mean"]:
@@ -421,7 +421,7 @@ if not df_city.empty:
 
     cols_final = [
         "time", "Geo_Code", "Country", "Year",
-        "temp_weighted", "at_weighted", "at_solar_weighted", "hdd_18", "cdd_21",
+        "temp_weighted", "at_solar_weighted", "hdd_18", "cdd_21",
         "solar_city_weighted", "wind_city_weighted",
         "wind100_mean", "wind100_p3", "solar_hub_ghi", "solar_hub_dni", "cloud_hub_mean",
         "solar_mw", "wind_total_mw", "solar_expected_mw", "wind_expected_mw"
