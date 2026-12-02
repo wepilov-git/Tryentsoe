@@ -192,3 +192,42 @@ df_hubs = pd.DataFrame(hub_fc_records, columns=["time", "Hub_ID", "wind_100m", "
 if not df_hubs.empty:
     df_hubs = df_hubs.merge(hubs_meta[["Hub_ID", "Geo_Code", "Hub_Group", "hw_norm"]], on="Hub_ID", how="inner")
 
+    df_w = df_hubs[df_hubs["Hub_Group"] == "WIND"].copy()
+    if not df_w.empty:
+        w100 = df_w["wind_100m"].to_numpy(np.float32)
+        hw = df_w["hw_norm"].to_numpy(np.float32)
+        w_eff = np.where(w100 > 25.0, 0.0, np.minimum(w100, 13.5))
+        df_w["w_mean"], df_w["w_p3"] = w100 * hw, ((w_eff ** 3) / (13.5 ** 3)) * hw
+        agg_city = agg_city.merge(df_w.groupby(["time", "Geo_Code"], as_index=False).agg(wind100_mean=("w_mean", "sum"), wind100_p3=("w_p3", "sum")), on=["time", "Geo_Code"], how="left")
+
+    df_s = df_hubs[df_hubs["Hub_Group"] == "SOLAR"].copy()
+    if not df_s.empty:
+        hs = df_s["hw_norm"].to_numpy(np.float32)
+        df_s["s_ghi"], df_s["s_dni"], df_s["s_cld"] = df_s["srad"].to_numpy(np.float32) * hs, df_s["drad"].to_numpy(np.float32) * hs, df_s["cloud"].to_numpy(np.float32) * hs
+        agg_city = agg_city.merge(df_s.groupby(["time", "Geo_Code"], as_index=False).agg(solar_hub_ghi=("s_ghi", "sum"), solar_hub_dni=("s_dni", "sum"), cloud_hub_mean=("s_cld", "sum")), on=["time", "Geo_Code"], how="left")
+
+for col in ["wind100_mean", "wind100_p3", "solar_hub_ghi", "solar_hub_dni", "cloud_hub_mean"]:
+    if col not in agg_city.columns:
+        agg_city[col] = None
+
+agg_city["Country"], agg_city["Year"], agg_city["created_at"] = agg_city["Geo_Code"].map(geo_to_country), agg_city["time"].str[:4].astype(int), run_ts
+cap_df = pd.read_sql_query("SELECT Geo_Code, Year, solar_mw, wind_total_mw FROM entsoe_installed_capacity;", conn)
+agg_city = agg_city.merge(cap_df, on=["Geo_Code", "Year"], how="left")
+agg_city["solar_expected_mw"] = ((agg_city["solar_hub_ghi"].fillna(agg_city["solar_city_weighted"]).fillna(0.0) / 1000.0) * agg_city["solar_mw"].fillna(0.0)).round(1)
+agg_city["wind_expected_mw"] = (agg_city["wind100_p3"].fillna(0.0) * agg_city["wind_total_mw"].fillna(0.0)).round(1)
+
+for c in ["temp_weighted", "at_solar_weighted", "hdd_18", "cdd_21", "wind_city_weighted", "wind100_mean"]:
+    agg_city[c] = pd.to_numeric(agg_city[c], errors="coerce").round(2)
+agg_city["wind100_p3"] = pd.to_numeric(agg_city["wind100_p3"], errors="coerce").round(4)
+for c in ["solar_city_weighted", "solar_hub_ghi", "solar_hub_dni", "cloud_hub_mean"]:
+    agg_city[c] = pd.to_numeric(agg_city[c], errors="coerce").round(1)
+
+cols_final = ["created_at", "time", "Geo_Code", "Country", "Year", "temp_weighted", "at_solar_weighted", "hdd_18", "cdd_21", "solar_city_weighted", "wind_city_weighted", "wind100_mean", "wind100_p3", "solar_hub_ghi", "solar_hub_dni", "cloud_hub_mean", "solar_mw", "wind_total_mw", "solar_expected_mw", "wind_expected_mw"]
+clean_rows = [[None if pd.isna(v) else v for v in r] for r in agg_city[cols_final].itertuples(index=False, name=None)]
+
+with conn:
+    conn.executemany(f"INSERT OR REPLACE INTO dam_weather_forecast ({','.join(cols_final)}) VALUES ({','.join(['?']*len(cols_final))})", clean_rows)
+conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+print(f"\nГотово! Збережено {len(clean_rows):,} прогнозних записів ECMWF у таблицю dam_weather_forecast.")
+print(pd.read_sql_query("SELECT time, Geo_Code, at_solar_weighted, wind100_mean, wind_expected_mw, solar_hub_ghi, solar_expected_mw FROM dam_weather_forecast WHERE created_at = ? AND Geo_Code = 'DE' AND time LIKE '% 12:00:00' ORDER BY time;", conn, params=(run_ts,)).to_string(index=False))
+conn.close()
