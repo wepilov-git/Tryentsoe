@@ -250,7 +250,7 @@ if not hubs_df.empty:
     end_str_h = END_DATE.strftime("%Y-%m-%d %H:%M:%S")
     for attempt in range(4):
         try:
-            r = session.get(om_url, params=params_h, timeout=45)
+            r = requests.get(om_url, params=params_h, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
             body = r.text.strip()
             if r.status_code == 200 and (body.startswith("{") or body.startswith("[")):
                 payload = r.json()
